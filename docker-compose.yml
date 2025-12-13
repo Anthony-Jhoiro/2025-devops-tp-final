@@ -31,6 +31,8 @@ services:
       # 'database' est le nom du service DB dans Docker Compose
       DATABASE_URL: "postgres://postgres:postgres@database:5432/christmas_gifts?sslmode=disable"
       PORT: 8080
+    ports:
+      - "8080:8080"
     # S'assure que la DB démarre avant l'API
     depends_on:
       - database
