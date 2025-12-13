@@ -3,6 +3,6 @@
 
 redirects:
   - from: /api/*
-    # Remplacer cette URL par l'URL définitive de votre service API Render
-    to: [URL_DU_SERVICE_WEB_API]/api/:splat
+    # Proxy vers l'API Render (remplace par l'URL réelle de ton backend)
+    to: https://two025-devops-tp-final.onrender.com/api/:splat
     status: 200
