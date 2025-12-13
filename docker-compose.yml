@@ -20,6 +20,17 @@ services:
     depends_on:
       - backend
 
+  storybook:
+    build:
+      context: ./frontend
+      dockerfile: storybook.dockerfile
+    ports:
+      - "6006:80"
+    volumes:
+      - ./frontend/src:/app/src
+      - ./frontend/.storybook:/app/.storybook
+      - /app/node_modules
+
   db:
     image: postgres:15
     environment:
