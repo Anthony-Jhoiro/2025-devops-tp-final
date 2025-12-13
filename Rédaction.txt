@@ -1,0 +1,5 @@
+Création de la base de donnée ainsi que de données avec ses données -> alors que non car elle serra crée automatiquement 
+dockerfile pour le back avec test
+puis dockerfile avec le front et test avec  nginx pour le revers proxy
+création du docker-compose pour essayer en local 
+exportation de la bdd pour neon
